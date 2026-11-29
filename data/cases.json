@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:11:04+00:00",
+ "generated_at": "2026-11-29T21:26:13+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": false,
@@ -12,9 +12,8 @@
   "complete_since": "2020-01-01",
   "sources": {
    "dockets": {
-    "resume_url": "https://www.courtlistener.com/api/rest/v4/dockets/",
     "complete": false,
-    "reason": "network timeouts",
+    "reason": "HTTP 502",
     "count": 0
    },
    "clusters": {
