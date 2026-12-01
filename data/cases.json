@@ -1,30 +1,32 @@
 {
- "generated_at": "2026-11-30T02:49:11+00:00",
+ "generated_at": "2026-12-01T03:55:37+00:00",
  "window_since": "2020-01-01",
  "coverage": {
-  "complete": true,
-  "run_complete": true,
-  "backfilling": [],
+  "complete": false,
+  "run_complete": false,
+  "backfilling": [
+   "dockets"
+  ],
   "window_since": "2020-01-01",
   "window_months": 18,
   "complete_since": "2020-01-01",
   "sources": {
    "dockets": {
-    "complete": true,
-    "reason": "ok",
-    "count": 1,
-    "resume_url": null
+    "resume_url": "https://www.courtlistener.com/api/rest/v4/dockets/",
+    "complete": false,
+    "reason": "network timeouts",
+    "count": 0
    },
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 10,
+    "count": 11,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 1,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +49,47 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8057,
+   "expected": 8058,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-11-25",
+  "latest_decision_date": "2026-11-30",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8945,
+  "total": 8946,
   "pending": 845,
   "scheduled": 0,
   "awaiting": 39,
-  "decided": 8061,
+  "decided": 8062,
   "precedential": 1455,
   "rule36": 4
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11143417",
+   "case_name": "Therabody, Inc. v. Hyperice Ip Subco, LLC",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-11-30",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11143417/therabody-inc-v-hyperice-ip-subco-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1949.ORDER.11-30-2026_2792992.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11143417/therabody-inc-v-hyperice-ip-subco-llc/",
+   "url_audio": null
+  },
   {
    "docket_number": "CL-11072063",
    "case_name": "Dunn v. Ssa",
