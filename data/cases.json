@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:55:45+00:00",
+ "generated_at": "2026-12-03T15:57:42+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": false,
@@ -26,7 +26,7 @@
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 1,
+    "count": 0,
     "resume_url": null
    },
    "audio": {
@@ -41,7 +41,7 @@
     "reason": "ok"
    },
    "opinion_rss": {
-    "count": 97,
+    "count": 98,
     "complete": true,
     "reason": "ok"
    }
@@ -49,25 +49,69 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8062,
+   "expected": 8064,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-02",
+  "latest_decision_date": "2026-12-03",
   "next_argument_date": null
  },
  "stats": {
   "total": 8950,
   "pending": 845,
   "scheduled": 0,
-  "awaiting": 39,
-  "decided": 8066,
+  "awaiting": 37,
+  "decided": 8068,
   "precedential": 1456,
   "rule36": 4
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "2023-2158",
+   "case_name": "VLSI Technology LLC v. OpenSky Industries, LLC",
+   "case_type": "Patent (PTAB)",
+   "origin": "United States Patent and Trademark Office",
+   "status": "Decided",
+   "date_filed": "2023-07-19",
+   "date_argued": "2026-05-08",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-03",
+    "precedential_status": null,
+    "disposition": "Opinion",
+    "url_cl": null,
+    "url_pdf": "https://www.cafc.uscourts.gov/12-03-2026-23-2158-vlsi-technology-llc-v-opensky-industries-llc-opinion-23-2158-opinion-12-3-2026_2795260/"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/68075523/vlsi-technology-llc-v-opensky-industries-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/104797/vlsi-technology-llc-v-opensky-industries-llc/"
+  },
+  {
+   "docket_number": "2023-2159",
+   "case_name": "OpenSky Industries, LLC v. VLSI Technology LLC",
+   "case_type": "Patent (PTAB)",
+   "origin": "United States Patent and Trademark Office",
+   "status": "Decided",
+   "date_filed": "2023-07-19",
+   "date_argued": "2026-06-01",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-03",
+    "precedential_status": null,
+    "disposition": "Opinion",
+    "url_cl": null,
+    "url_pdf": "https://www.cafc.uscourts.gov/12-03-2026-23-2159-opensky-industries-llc-v-vlsi-technology-llc-opinion-23-2159-opinion-12-3-2026_2795271/"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/73303872/opensky-industries-llc-v-vlsi-technology-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/105178/opensky-industries-llc-v-vlsi-technology-llc/"
+  },
   {
    "docket_number": "CL-11196251",
    "case_name": "George v. United States",
@@ -2110,7 +2154,7 @@
    "decision": {
     "date": "2026-10-30",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11050556/micron-technology-inc-v-besang-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1320.OPINION.10-30-2026_2779607.pdf"
    },
@@ -134176,38 +134220,6 @@
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/9414303/neese-v-mspb/",
    "url_audio": null
-  },
-  {
-   "docket_number": "2023-2158",
-   "case_name": "VLSI Technology LLC v. OpenSky Industries, LLC",
-   "case_type": "Patent (PTAB)",
-   "origin": "United States Patent and Trademark Office",
-   "status": "Argued \u2014 Awaiting Decision",
-   "date_filed": "2023-07-19",
-   "date_argued": "2026-05-08",
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/68075523/vlsi-technology-llc-v-opensky-industries-llc/",
-   "url_audio": "https://www.courtlistener.com/audio/104797/vlsi-technology-llc-v-opensky-industries-llc/"
-  },
-  {
-   "docket_number": "2023-2159",
-   "case_name": "OpenSky Industries, LLC v. VLSI Technology LLC",
-   "case_type": "Patent (PTAB)",
-   "origin": "United States Patent and Trademark Office",
-   "status": "Argued \u2014 Awaiting Decision",
-   "date_filed": "2023-07-19",
-   "date_argued": "2026-06-01",
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/73303872/opensky-industries-llc-v-vlsi-technology-llc/",
-   "url_audio": "https://www.courtlistener.com/audio/105178/opensky-industries-llc-v-vlsi-technology-llc/"
   },
   {
    "docket_number": "CL-9414570",
