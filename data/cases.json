@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:26:48+00:00",
+ "generated_at": "2026-12-03T18:49:49+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": false,
@@ -26,7 +26,7 @@
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 4,
+    "count": 0,
     "resume_url": null
    },
    "audio": {
