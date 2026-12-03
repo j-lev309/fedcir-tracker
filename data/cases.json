@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:57:42+00:00",
+ "generated_at": "2026-12-03T17:26:48+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": false,
@@ -20,13 +20,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 5,
+    "count": 9,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 4,
     "resume_url": null
    },
    "audio": {
@@ -49,7 +49,7 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8064,
+   "expected": 8066,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
@@ -58,41 +58,19 @@
   "next_argument_date": null
  },
  "stats": {
-  "total": 8950,
+  "total": 8951,
   "pending": 845,
   "scheduled": 0,
-  "awaiting": 37,
-  "decided": 8068,
-  "precedential": 1456,
+  "awaiting": 36,
+  "decided": 8070,
+  "precedential": 1459,
   "rule36": 4
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
   {
-   "docket_number": "2023-2158",
-   "case_name": "VLSI Technology LLC v. OpenSky Industries, LLC",
-   "case_type": "Patent (PTAB)",
-   "origin": "United States Patent and Trademark Office",
-   "status": "Decided",
-   "date_filed": "2023-07-19",
-   "date_argued": "2026-05-08",
-   "argument": null,
-   "decision": {
-    "date": "2026-12-03",
-    "precedential_status": null,
-    "disposition": "Opinion",
-    "url_cl": null,
-    "url_pdf": "https://www.cafc.uscourts.gov/12-03-2026-23-2158-vlsi-technology-llc-v-opensky-industries-llc-opinion-23-2158-opinion-12-3-2026_2795260/"
-   },
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/68075523/vlsi-technology-llc-v-opensky-industries-llc/",
-   "url_audio": "https://www.courtlistener.com/audio/104797/vlsi-technology-llc-v-opensky-industries-llc/"
-  },
-  {
    "docket_number": "2023-2159",
-   "case_name": "OpenSky Industries, LLC v. VLSI Technology LLC",
+   "case_name": "Opensky Industries, LLC v. Vlsi Technology LLC",
    "case_type": "Patent (PTAB)",
    "origin": "United States Patent and Trademark Office",
    "status": "Decided",
@@ -101,16 +79,88 @@
    "argument": null,
    "decision": {
     "date": "2026-12-03",
-    "precedential_status": null,
+    "precedential_status": "Published",
     "disposition": "Opinion",
-    "url_cl": null,
-    "url_pdf": "https://www.cafc.uscourts.gov/12-03-2026-23-2159-opensky-industries-llc-v-vlsi-technology-llc-opinion-23-2159-opinion-12-3-2026_2795271/"
+    "url_cl": "https://www.courtlistener.com/opinion/11216034/opensky-industries-llc-v-vlsi-technology-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/23-2159.OPINION.12-3-2026_2795271.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/73303872/opensky-industries-llc-v-vlsi-technology-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/105178/opensky-industries-llc-v-vlsi-technology-llc/"
+  },
+  {
+   "docket_number": "CL-11216035",
+   "case_name": "Divx, LLC v. Netflix, Inc.",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-03",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11216035/divx-llc-v-netflix-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-1011.ORDER.12-3-2026_2795268.pdf"
    },
    "panel": [],
    "patent_issues": [],
    "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/73303872/opensky-industries-llc-v-vlsi-technology-llc/",
-   "url_audio": "https://www.courtlistener.com/audio/105178/opensky-industries-llc-v-vlsi-technology-llc/"
+   "url_cl": "https://www.courtlistener.com/opinion/11216035/divx-llc-v-netflix-inc/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "2023-2158",
+   "case_name": "Vlsi Technology LLC v. Opensky Industries, LLC",
+   "case_type": "Patent (PTAB)",
+   "origin": "United States Patent and Trademark Office",
+   "status": "Decided",
+   "date_filed": "2023-07-19",
+   "date_argued": "2026-05-08",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-03",
+    "precedential_status": "Published",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11216026/vlsi-technology-llc-v-opensky-industries-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/23-2158.OPINION.12-3-2026_2795260.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/68075523/vlsi-technology-llc-v-opensky-industries-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/104797/vlsi-technology-llc-v-opensky-industries-llc/"
+  },
+  {
+   "docket_number": "2023-2354",
+   "case_name": "Patent Quality Assurance LLC v. Vlsi Technology LLC",
+   "case_type": "Patent (PTAB)",
+   "origin": "United States Patent and Trademark Office",
+   "status": "Decided",
+   "date_filed": "2023-09-06",
+   "date_argued": "2026-05-08",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-03",
+    "precedential_status": "Published",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11216027/patent-quality-assurance-llc-v-vlsi-technology-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/23-2354.OPINION.12-3-2026_2795294.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/68487965/patent-quality-assurance-llc-v-vlsi-technology-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/104799/patent-quality-assurance-llc-v-vlsi-technology-llc/"
   },
   {
    "docket_number": "CL-11196251",
@@ -2130,7 +2180,7 @@
    "decision": {
     "date": "2026-10-30",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11050559/google-llc-v-sonos-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1346.OPINION.10-30-2026_2779628.pdf"
    },
@@ -129738,22 +129788,6 @@
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/9425845/dali-wireless-inc-v-commscope-technologies-llc/",
    "url_audio": "https://www.courtlistener.com/audio/87439/dali-wireless-inc-v-commscope-technologies-llc/"
-  },
-  {
-   "docket_number": "2023-2354",
-   "case_name": "Patent Quality Assurance LLC v. VLSI Technology LLC",
-   "case_type": "Patent (PTAB)",
-   "origin": "United States Patent and Trademark Office",
-   "status": "Argued \u2014 Awaiting Decision",
-   "date_filed": "2023-09-06",
-   "date_argued": "2026-05-08",
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/68487965/patent-quality-assurance-llc-v-vlsi-technology-llc/",
-   "url_audio": "https://www.courtlistener.com/audio/104799/patent-quality-assurance-llc-v-vlsi-technology-llc/"
   },
   {
    "docket_number": "2023-136",
