@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:29:33+00:00",
+ "generated_at": "2026-12-04T22:33:54+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -12,19 +12,19 @@
    "dockets": {
     "complete": true,
     "reason": "ok",
-    "count": 2,
+    "count": 1,
     "resume_url": null
    },
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 10,
+    "count": 9,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 1,
+    "count": 0,
     "resume_url": null
    },
    "audio": {
