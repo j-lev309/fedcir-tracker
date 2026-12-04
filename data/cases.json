@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:45:37+00:00",
+ "generated_at": "2026-12-04T21:29:33+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -12,19 +12,19 @@
    "dockets": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 2,
     "resume_url": null
    },
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 9,
+    "count": 10,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 1,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +47,47 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8066,
+   "expected": 8067,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-03",
+  "latest_decision_date": "2026-12-04",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8951,
-  "pending": 845,
+  "total": 8953,
+  "pending": 846,
   "scheduled": 0,
   "awaiting": 36,
-  "decided": 8070,
+  "decided": 8071,
   "precedential": 1459,
   "rule36": 4
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11239144",
+   "case_name": "Ditar, S.A. v. United States",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-04",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11239144/ditar-sa-v-united-states/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-1155.ORDER.12-4-2026_2795999.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11239144/ditar-sa-v-united-states/",
+   "url_audio": null
+  },
   {
    "docket_number": "2023-2159",
    "case_name": "Opensky Industries, LLC v. Vlsi Technology LLC",
@@ -581,6 +603,22 @@
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/11067696/in-re-ollnova-technologies-ltd/",
    "url_audio": "https://www.courtlistener.com/audio/104165/ollnova-technologies-ltd-v-ecobee-technologies-ulc/"
+  },
+  {
+   "docket_number": "2027-1156",
+   "case_name": "Minority Veterans of America v. Secretary of Veterans Affairs",
+   "case_type": "Other / Unclassified",
+   "origin": "Department of Veterans Affairs",
+   "status": "Pending / Briefing",
+   "date_filed": "2026-11-20",
+   "date_argued": null,
+   "argument": null,
+   "decision": null,
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/75240479/minority-veterans-of-america-v-secretary-of-veterans-affairs/",
+   "url_audio": null
   },
   {
    "docket_number": "2025-1960",
