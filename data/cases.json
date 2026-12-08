@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:34:27+00:00",
+ "generated_at": "2026-12-08T02:57:49+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -12,7 +12,7 @@
    "dockets": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 1,
     "resume_url": null
    },
    "clusters": {
@@ -30,7 +30,7 @@
    "audio": {
     "complete": true,
     "reason": "ok",
-    "count": 16,
+    "count": 27,
     "resume_url": null
    },
    "scheduled_arguments": {
@@ -71975,7 +71975,7 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/docket/70218339/broadcom-corporation-v-netflix-inc/",
-   "url_audio": null
+   "url_audio": "https://www.courtlistener.com/audio/107933/broadcom-corporation-v-netflix-inc/"
   },
   {
    "docket_number": "CL-10513861",
@@ -81277,7 +81277,7 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/docket/71169768/vanda-pharmaceuticals-inc-v-united-states/",
-   "url_audio": null
+   "url_audio": "https://www.courtlistener.com/audio/107924/vanda-pharmaceuticals-inc-v-united-states/"
   },
   {
    "docket_number": "CL-10330921",
@@ -106967,7 +106967,7 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/docket/68883583/messal-v-mspb/",
-   "url_audio": null
+   "url_audio": "https://www.courtlistener.com/audio/107930/messal-v-mspb/"
   },
   {
    "docket_number": "CL-9501686",
