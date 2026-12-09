@@ -1,36 +1,38 @@
 {
- "generated_at": "2026-12-08T07:10:34+00:00",
+ "generated_at": "2026-12-09T00:13:18+00:00",
  "window_since": "2020-01-01",
  "coverage": {
-  "complete": true,
-  "run_complete": true,
-  "backfilling": [],
+  "complete": false,
+  "run_complete": false,
+  "backfilling": [
+   "dockets"
+  ],
   "window_since": "2020-01-01",
   "window_months": 18,
   "complete_since": "2020-01-01",
   "sources": {
    "dockets": {
-    "complete": true,
-    "reason": "ok",
-    "count": 1,
-    "resume_url": null
+    "resume_url": "https://www.courtlistener.com/api/rest/v4/dockets/",
+    "complete": false,
+    "reason": "network timeouts",
+    "count": 0
    },
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 9,
+    "count": 13,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 4,
     "resume_url": null
    },
    "audio": {
     "complete": true,
     "reason": "ok",
-    "count": 11,
+    "count": 20,
     "resume_url": null
    },
    "scheduled_arguments": {
@@ -47,25 +49,113 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8067,
+   "expected": 8071,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-04",
+  "latest_decision_date": "2026-12-08",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8953,
+  "total": 8957,
   "pending": 846,
   "scheduled": 0,
   "awaiting": 36,
-  "decided": 8071,
+  "decided": 8075,
   "precedential": 1459,
   "rule36": 4
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11396999",
+   "case_name": "Sleevi v. MSPB",
+   "case_type": "Federal Employment",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-08",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11396999/sleevi-v-mspb/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1534.OPINION.12-8-2026_2797250.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11396999/sleevi-v-mspb/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11397000",
+   "case_name": "Koroma v. DVA",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-08",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11397000/koroma-v-dva/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1587.OPINION.12-8-2026_2797238.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11397000/koroma-v-dva/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11396998",
+   "case_name": "Uusi, LLC v. Samsung Electronics Co., Ltd.",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-08",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11396998/uusi-llc-v-samsung-electronics-co-ltd/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1640.OPINION.12-8-2026_2797264.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11396998/uusi-llc-v-samsung-electronics-co-ltd/",
+   "url_audio": "https://www.courtlistener.com/audio/107486/uusi-llc-v-samsung-electronics-co-ltd/"
+  },
+  {
+   "docket_number": "CL-11397058",
+   "case_name": "Ruth v. United States",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-08",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11397058/ruth-v-united-states/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2107.ORDER.12-8-2026_2797333.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11397058/ruth-v-united-states/",
+   "url_audio": null
+  },
   {
    "docket_number": "CL-11239144",
    "case_name": "Ditar, S.A. v. United States",
@@ -56668,7 +56758,7 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/docket/71135923/cellulose-material-solutions-llc-v-sc-marketing-group-inc/",
-   "url_audio": null
+   "url_audio": "https://www.courtlistener.com/audio/107985/cellulose-material-solutions-llc-v-sc-marketing-group-inc/"
   },
   {
    "docket_number": "2024-2346",
@@ -82701,7 +82791,7 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/docket/69600230/shanghai-tainai-bearing-co-ltd-v-united-states/",
-   "url_audio": null
+   "url_audio": "https://www.courtlistener.com/audio/107968/shanghai-tainai-bearing-co-ltd-v-united-states/"
   },
   {
    "docket_number": "2023-2171",
@@ -85999,7 +86089,7 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/10297092/baptiste-v-dhs/",
-   "url_audio": null
+   "url_audio": "https://www.courtlistener.com/audio/107986/baptiste-v-dhs/"
   },
   {
    "docket_number": "CL-10297090",
