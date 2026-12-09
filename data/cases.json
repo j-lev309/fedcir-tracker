@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T02:31:01+00:00",
+ "generated_at": "2026-12-09T04:15:30+00:00",
  "window_since": "2020-01-01",
  "coverage": {
-  "complete": true,
-  "run_complete": true,
+  "complete": false,
+  "run_complete": false,
   "backfilling": [],
   "window_since": "2020-01-01",
   "window_months": 18,
@@ -16,10 +16,9 @@
     "resume_url": null
    },
    "clusters": {
-    "complete": true,
-    "reason": "ok",
-    "count": 4,
-    "resume_url": null
+    "complete": false,
+    "reason": "HTTP 502",
+    "count": 0
    },
    "opinions": {
     "complete": true,
