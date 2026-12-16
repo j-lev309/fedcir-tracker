@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:35:23+00:00",
+ "generated_at": "2026-12-16T21:44:28+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 12,
+    "count": 18,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 6,
     "resume_url": null
    },
    "audio": {
@@ -39,7 +39,7 @@
     "reason": "ok"
    },
    "opinion_rss": {
-    "count": 98,
+    "count": 99,
     "complete": true,
     "reason": "ok"
    }
@@ -47,25 +47,183 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8100,
+   "expected": 8107,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-15",
+  "latest_decision_date": "2026-12-16",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8978,
-  "pending": 839,
+  "total": 8983,
+  "pending": 837,
   "scheduled": 0,
   "awaiting": 34,
-  "decided": 8105,
+  "decided": 8112,
   "precedential": 1462,
   "rule36": 5
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11436430",
+   "case_name": "Zheng v. MSPB",
+   "case_type": "Federal Employment",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11436430/zheng-v-mspb/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2188.ORDER.12-16-2026_2801366.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11436430/zheng-v-mspb/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11436434",
+   "case_name": "Ellzey v. United States",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11436434/ellzey-v-united-states/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2235.ORDER.12-16-2026_2801342.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11436434/ellzey-v-united-states/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "2026-2085",
+   "case_name": "Perales v. 119th U.S. House of Representatives",
+   "case_type": "Patent (District Ct.)",
+   "origin": "United States District Court for the District of Columbia",
+   "status": "Decided",
+   "date_filed": "2026-07-30",
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": "Unpublished",
+    "disposition": "Order",
+    "url_cl": "https://www.courtlistener.com/opinion/11436327/perales-v-119th-us-house-of-representatives/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2085.ORDER.12-16-2026_2801312.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/74645636/perales-v-119th-us-house-of-representatives/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11436431",
+   "case_name": "Wright v. Collins",
+   "case_type": "Veterans",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11436431/wright-v-collins/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2067.OPINION.12-16-2026_2801331.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11436431/wright-v-collins/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11436432",
+   "case_name": "Kelley v. MSPB",
+   "case_type": "Federal Employment",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11436432/kelley-v-mspb/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1435.ORDER.12-16-2026_2801357.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11436432/kelley-v-mspb/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11436433",
+   "case_name": "In Re ICE CASTLES, LLC",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11436433/in-re-ice-castles-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1754.RULE_36_JUDGMENT.12-16-2026_2801323.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11436433/in-re-ice-castles-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/108147/in-re-ice-castles-llc/"
+  },
+  {
+   "docket_number": "2026-1796",
+   "case_name": "Cisco Systems, Inc. v. Dynamic Mesh Networks, Inc.",
+   "case_type": "Patent (District Ct.)",
+   "origin": "United States District Court for the Northern District of California",
+   "status": "Decided",
+   "date_filed": "2026-05-07",
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-16",
+    "precedential_status": null,
+    "disposition": "Order",
+    "url_cl": null,
+    "url_pdf": "https://www.cafc.uscourts.gov/12-16-2026-26-1796-cisco-systems-inc-v-dynamic-mesh-networks-inc-order-26-1796-order-12-16-2026_2801609/"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/73347717/cisco-systems-inc-v-dynamic-mesh-networks-inc/",
+   "url_audio": null
+  },
   {
    "docket_number": "CL-11435197",
    "case_name": "Lentz v. Interior",
@@ -2300,7 +2458,7 @@
    "decision": {
     "date": "2026-11-10",
     "precedential_status": "Unpublished",
-    "disposition": "Order",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11059146/netlist-inc-v-micron-technology-texas-llc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1936.ORDER.11-10-2026_2784939.pdf"
    },
@@ -9671,22 +9829,6 @@
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/10936594/on24-inc-v-webinarnet-inc/",
    "url_audio": "https://www.courtlistener.com/audio/105660/on24-inc-v-webinarnet-inc/"
-  },
-  {
-   "docket_number": "2026-2085",
-   "case_name": "Perales v. 119th U.S. House of Representatives",
-   "case_type": "Patent (District Ct.)",
-   "origin": "United States District Court for the District of Columbia",
-   "status": "Pending / Briefing",
-   "date_filed": "2026-07-30",
-   "date_argued": null,
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/74645636/perales-v-119th-us-house-of-representatives/",
-   "url_audio": null
   },
   {
    "docket_number": "CL-10936231",
@@ -19298,22 +19440,6 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/docket/73309995/yc-rubber-co-north-america-llc-v-united-states/",
-   "url_audio": null
-  },
-  {
-   "docket_number": "2026-1796",
-   "case_name": "Cisco Systems, Inc. v. Dynamic Mesh Networks, Inc.",
-   "case_type": "Patent (District Ct.)",
-   "origin": "United States District Court for the Northern District of California",
-   "status": "Pending / Briefing",
-   "date_filed": "2026-05-07",
-   "date_argued": null,
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/73347717/cisco-systems-inc-v-dynamic-mesh-networks-inc/",
    "url_audio": null
   },
   {
