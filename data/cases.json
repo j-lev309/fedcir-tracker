@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:51:35+00:00",
+ "generated_at": "2026-12-17T18:25:20+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 18,
+    "count": 23,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 5,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +47,141 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8107,
+   "expected": 8114,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-16",
+  "latest_decision_date": "2026-12-17",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8983,
+  "total": 8985,
   "pending": 837,
   "scheduled": 0,
-  "awaiting": 34,
-  "decided": 8112,
-  "precedential": 1462,
-  "rule36": 5
+  "awaiting": 31,
+  "decided": 8117,
+  "precedential": 1464,
+  "rule36": 3
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "2025-1166",
+   "case_name": "Cooper v. Collins",
+   "case_type": "Veterans",
+   "origin": "United States Court of Appeals for Veterans Claims",
+   "status": "Decided",
+   "date_filed": "2024-11-12",
+   "date_argued": "2026-09-10",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-17",
+    "precedential_status": "Published",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11448533/cooper-v-collins/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1166.OPINION.12-17-2026_2802035.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/74691470/cooper-v-collins/",
+   "url_audio": "https://www.courtlistener.com/audio/106220/cooper-v-collins/"
+  },
+  {
+   "docket_number": "2024-2350",
+   "case_name": "Kove Io, Inc. v. Amazon Web Services, Inc.",
+   "case_type": "Patent (District Ct.)",
+   "origin": "United States District Court for the Northern District of Illinois",
+   "status": "Decided",
+   "date_filed": "2024-09-24",
+   "date_argued": "2026-05-08",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-17",
+    "precedential_status": "Published",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11448530/kove-io-inc-v-amazon-web-services-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/24-2350.OPINION.12-17-2026_2802051.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/70862539/kove-io-inc-v-amazon-web-services-inc/",
+   "url_audio": "https://www.courtlistener.com/audio/104792/kove-io-inc-v-amazon-web-services-inc/"
+  },
+  {
+   "docket_number": "CL-11448532",
+   "case_name": "Douse v. Delta Airlines, Inc.",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-17",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11448532/douse-v-delta-airlines-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2132.ORDER.12-17-2026_2802061.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11448532/douse-v-delta-airlines-inc/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "2025-1122",
+   "case_name": "Proslide Technology, Inc. v. Whitewater West Industries, Ltd.",
+   "case_type": "Patent (District Ct.)",
+   "origin": "United States District Court for the Middle District of Florida",
+   "status": "Decided",
+   "date_filed": "2024-10-28",
+   "date_argued": "2026-05-07",
+   "argument": null,
+   "decision": {
+    "date": "2026-12-17",
+    "precedential_status": "Unpublished",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11448529/proslide-technology-inc-v-whitewater-west-industries-ltd/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1122.OPINION.12-17-2026_2802018.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/69880720/proslide-technology-inc-v-whitewater-west-industries-ltd/",
+   "url_audio": "https://www.courtlistener.com/audio/104759/proslide-technology-inc-v-whitewater-west-industries-ltd/"
+  },
+  {
+   "docket_number": "CL-11448531",
+   "case_name": "In Re JORDAN",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-17",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11448531/in-re-jordan/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-161.ORDER.12-17-2026_2802021.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11448531/in-re-jordan/",
+   "url_audio": null
+  },
   {
    "docket_number": "CL-11436430",
    "case_name": "Zheng v. MSPB",
@@ -2128,7 +2244,7 @@
    "decision": {
     "date": "2026-11-12",
     "precedential_status": "Unpublished",
-    "disposition": "Rule 36 Judgment",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11060039/in-re-blaze-mobile-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1484.RULE_36_JUDGMENT.11-12-2026_2785259.pdf"
    },
@@ -2152,7 +2268,7 @@
    "decision": {
     "date": "2026-11-12",
     "precedential_status": "Unpublished",
-    "disposition": "Rule 36 Judgment",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11060038/in-re-blaze-mobile-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1485.RULE_36_JUDGMENT.11-12-2026_2785272.pdf"
    },
@@ -2176,7 +2292,7 @@
    "decision": {
     "date": "2026-11-12",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11060040/drake-v-collins/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1524.OPINION.11-12-2026_2785218.pdf"
    },
@@ -89874,22 +89990,6 @@
    "url_audio": null
   },
   {
-   "docket_number": "2025-1166",
-   "case_name": "Cooper v. Collins",
-   "case_type": "Veterans",
-   "origin": "United States Court of Appeals for Veterans Claims",
-   "status": "Argued \u2014 Awaiting Decision",
-   "date_filed": "2024-11-12",
-   "date_argued": "2026-09-10",
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/74691470/cooper-v-collins/",
-   "url_audio": "https://www.courtlistener.com/audio/106220/cooper-v-collins/"
-  },
-  {
    "docket_number": "CL-10267131",
    "case_name": "Avila v. Department of Agriculture",
    "case_type": "Other / Unclassified",
@@ -90952,22 +91052,6 @@
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/10161952/sullivan-v-opm/",
    "url_audio": null
-  },
-  {
-   "docket_number": "2025-1122",
-   "case_name": "ProSlide Technology, Inc. v. WhiteWater West Industries, Ltd.",
-   "case_type": "Patent (District Ct.)",
-   "origin": "United States District Court for the Middle District of Florida",
-   "status": "Argued \u2014 Awaiting Decision",
-   "date_filed": "2024-10-28",
-   "date_argued": "2026-05-07",
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/69880720/proslide-technology-inc-v-whitewater-west-industries-ltd/",
-   "url_audio": "https://www.courtlistener.com/audio/104759/proslide-technology-inc-v-whitewater-west-industries-ltd/"
   },
   {
    "docket_number": "CL-10161232",
@@ -92862,22 +92946,6 @@
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/10124417/in-re-polynt-composites-norway-as/",
    "url_audio": null
-  },
-  {
-   "docket_number": "2024-2350",
-   "case_name": "Kove IO, Inc. v. Amazon Web Services, Inc.",
-   "case_type": "Patent (District Ct.)",
-   "origin": "United States District Court for the Northern District of Illinois",
-   "status": "Argued \u2014 Awaiting Decision",
-   "date_filed": "2024-09-24",
-   "date_argued": "2026-05-08",
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/70862539/kove-io-inc-v-amazon-web-services-inc/",
-   "url_audio": "https://www.courtlistener.com/audio/104792/kove-io-inc-v-amazon-web-services-inc/"
   },
   {
    "docket_number": "2023-1334",
