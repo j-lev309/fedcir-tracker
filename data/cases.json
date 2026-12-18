@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:38:35+00:00",
+ "generated_at": "2026-12-18T18:05:41+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 23,
+    "count": 25,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 2,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +47,71 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8114,
+   "expected": 8116,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-17",
+  "latest_decision_date": "2026-12-18",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8985,
-  "pending": 837,
+  "total": 8986,
+  "pending": 836,
   "scheduled": 0,
   "awaiting": 31,
-  "decided": 8117,
+  "decided": 8119,
   "precedential": 1464,
   "rule36": 3
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11450491",
+   "case_name": "Xene Corp. v. Nouryon B.V.",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-18",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11450491/xene-corp-v-nouryon-bv/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1035.OPINION.12-18-2026_2802897.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11450491/xene-corp-v-nouryon-bv/",
+   "url_audio": "https://www.courtlistener.com/audio/106791/xene-corp-v-nouryon-bv/"
+  },
+  {
+   "docket_number": "2025-1651",
+   "case_name": "Robocast, Inc. v. Netflix, Inc.",
+   "case_type": "Patent (District Ct.)",
+   "origin": "United States District Court for the District of Delaware",
+   "status": "Decided",
+   "date_filed": "2025-04-17",
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-18",
+    "precedential_status": "Unpublished",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11450492/robocast-inc-v-netflix-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1651.OPINION.12-18-2026_2802860.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/70196476/robocast-inc-v-netflix-inc/",
+   "url_audio": "https://www.courtlistener.com/audio/107359/robocast-inc-v-netflix-inc/"
+  },
   {
    "docket_number": "2025-1166",
    "case_name": "Cooper v. Collins",
@@ -2020,7 +2066,7 @@
    "decision": {
     "date": "2026-11-13",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11060597/in-re-netlist-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/24-2304.OPINION.11-13-2026_2786038.pdf"
    },
@@ -75620,22 +75666,6 @@
    },
    "url_cl": "https://www.courtlistener.com/opinion/10380478/montejo-v-labor/",
    "url_audio": null
-  },
-  {
-   "docket_number": "2025-1651",
-   "case_name": "Robocast, Inc. v. Netflix, Inc.",
-   "case_type": "Patent (District Ct.)",
-   "origin": "United States District Court for the District of Delaware",
-   "status": "Pending / Briefing",
-   "date_filed": "2025-04-17",
-   "date_argued": null,
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/70196476/robocast-inc-v-netflix-inc/",
-   "url_audio": "https://www.courtlistener.com/audio/107359/robocast-inc-v-netflix-inc/"
   },
   {
    "docket_number": "2025-1655",
