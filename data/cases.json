@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:46:35+00:00",
+ "generated_at": "2026-12-22T19:57:04+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 9,
+    "count": 18,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 9,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +47,229 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8123,
+   "expected": 8131,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-21",
+  "latest_decision_date": "2026-12-22",
   "next_argument_date": null
  },
  "stats": {
-  "total": 8992,
-  "pending": 835,
+  "total": 9001,
+  "pending": 836,
   "scheduled": 0,
   "awaiting": 31,
-  "decided": 8126,
-  "precedential": 1465,
+  "decided": 8134,
+  "precedential": 1466,
   "rule36": 3
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11452796",
+   "case_name": "In Re CARMA TECHNOLOGY, CORP.",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452796/in-re-carma-technology-corp/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-104.ORDER.12-22-2026_2804851.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452796/in-re-carma-technology-corp/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11452792",
+   "case_name": "Titan International Technologies, Ltd. v. Cobra Firing Systems, LLC",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452792/titan-international-technologies-ltd-v-cobra-firing-systems-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1950.OPINION.12-22-2026_2804840.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452792/titan-international-technologies-ltd-v-cobra-firing-systems-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/106757/titan-international-technologies-ltd-v-cobra-firing-systems-llc/"
+  },
+  {
+   "docket_number": "CL-11452797",
+   "case_name": "In Re BEY",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452797/in-re-bey/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-108.ORDER.12-22-2026_2804894.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452797/in-re-bey/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11452722",
+   "case_name": "Green v. MSPB",
+   "case_type": "Federal Employment",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452722/green-v-mspb/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1664.OPINION.12-22-2026_2804791.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452722/green-v-mspb/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11452723",
+   "case_name": "Baptiste v. Dhs",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452723/baptiste-v-dhs/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/24-2377.RULE_36_JUDGMENT.12-11-2026_2799309.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452723/baptiste-v-dhs/",
+   "url_audio": "https://www.courtlistener.com/audio/107986/baptiste-v-dhs/"
+  },
+  {
+   "docket_number": "CL-11452791",
+   "case_name": "Valencia v. Collins",
+   "case_type": "Veterans",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452791/valencia-v-collins/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1667.OPINION.12-22-2026_2804878.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452791/valencia-v-collins/",
+   "url_audio": "https://www.courtlistener.com/audio/107983/valencia-v-collins/"
+  },
+  {
+   "docket_number": "CL-11452793",
+   "case_name": "The Green Pet Shop Enterprises, LLC v. Comfort Revolution",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Published",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452793/the-green-pet-shop-enterprises-llc-v-comfort-revolution/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1780.OPINION.12-22-2026_2804825.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452793/the-green-pet-shop-enterprises-llc-v-comfort-revolution/",
+   "url_audio": "https://www.courtlistener.com/audio/107465/the-green-pet-shop-enterprises-llc-v-comfort-revolution/"
+  },
+  {
+   "docket_number": "CL-11452794",
+   "case_name": "Streit v. Private Identity, LLC",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452794/streit-v-private-identity-llc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1433.OPINION.12-22-2026_2804817.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452794/streit-v-private-identity-llc/",
+   "url_audio": "https://www.courtlistener.com/audio/105323/streit-v-private-identity-llc/"
+  },
+  {
+   "docket_number": "CL-11452795",
+   "case_name": "In Re SANDERS",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-22",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11452795/in-re-sanders/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-105.ORDER.12-22-2026_2804870.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11452795/in-re-sanders/",
+   "url_audio": null
+  },
   {
    "docket_number": "CL-11452319",
    "case_name": "Cemco, LLC v. Kpsi Innovations Inc.",
@@ -2178,7 +2382,7 @@
    "decision": {
     "date": "2026-11-16",
     "precedential_status": "Published",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11062678/traxcell-technologies-llc-v-cellco-partnership/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1496.OPINION.11-16-2026_2786749.pdf"
    },
@@ -2366,28 +2570,6 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/11060598/green-v-mspb/",
-   "url_audio": null
-  },
-  {
-   "docket_number": "2026-1493",
-   "case_name": "Apple Inc. v. Smith Interface Technologies, LLC",
-   "case_type": "Patent (PTAB)",
-   "origin": "United States Patent and Trademark Office",
-   "status": "Decided",
-   "date_filed": "2026-03-05",
-   "date_argued": null,
-   "argument": null,
-   "decision": {
-    "date": "2026-11-13",
-    "precedential_status": null,
-    "disposition": "Order",
-    "url_cl": null,
-    "url_pdf": "https://www.cafc.uscourts.gov/11-13-2026-26-1493-apple-inc-v-smith-interface-technologies-llc-order-26-1493-order-11-13-2026_2786335/"
-   },
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/73272461/apple-inc-v-smith-interface-technologies-llc/",
    "url_audio": null
   },
   {
@@ -26633,6 +26815,22 @@
    "summary": "The Federal Circuit vacated and remanded the Veterans Court's decision, concluding that the Veterans Court may have committed legal error by holding that a Board's failure to support findings about specific jobs' characteristics was harmless under the TDIU standard of 38 C.F.R. \u00a7 4.16(b), because the court relied too heavily on Smith v. Shinseki's holding that job-market analysis is not required while potentially overlooking the requirement that core factual findings must be grounded in concrete evidence under the Zurko standard. The court did not address whether the Board was required to consider whether jobs identified could provide substantially gainful (non-marginal) employment, as that issue was not meaningfully raised before the Veterans Court.",
    "url_cl": "https://www.courtlistener.com/opinion/10804133/janich-v-collins/",
    "url_audio": "https://www.courtlistener.com/audio/102580/janich-v-collins/"
+  },
+  {
+   "docket_number": "2026-1493",
+   "case_name": "Apple Inc. v. Smith Interface Technologies, LLC",
+   "case_type": "Patent (PTAB)",
+   "origin": "United States Patent and Trademark Office",
+   "status": "Pending / Briefing",
+   "date_filed": "2026-03-05",
+   "date_argued": null,
+   "argument": null,
+   "decision": null,
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/73272461/apple-inc-v-smith-interface-technologies-llc/",
+   "url_audio": null
   },
   {
    "docket_number": "2026-1459",
