@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:01:47+00:00",
+ "generated_at": "2026-12-28T23:22:52+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 19,
+    "count": 21,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 2,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +47,71 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8134,
+   "expected": 8136,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-23",
+  "latest_decision_date": "2026-12-28",
   "next_argument_date": null
  },
  "stats": {
-  "total": 9003,
+  "total": 9005,
   "pending": 835,
   "scheduled": 0,
   "awaiting": 31,
-  "decided": 8137,
+  "decided": 8139,
   "precedential": 1466,
   "rule36": 3
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11456490",
+   "case_name": "In Re CROWDSTRIKE, INC.",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-28",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11456490/in-re-crowdstrike-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-101.ORDER.12-28-2026_2806277.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11456490/in-re-crowdstrike-inc/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11456547",
+   "case_name": "Acceleration Bay, LLC v. Amazon Web Services, Inc.",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-28",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11456547/acceleration-bay-llc-v-amazon-web-services-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1754.ORDER.12-28-2026_2806547.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11456547/acceleration-bay-llc-v-amazon-web-services-inc/",
+   "url_audio": null
+  },
   {
    "docket_number": "2026-1721",
    "case_name": "Solos Technology Ltd. v. Meta Platforms, Inc.",
@@ -2294,7 +2340,7 @@
    "decision": {
     "date": "2026-11-18",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11065211/edge-systems-llc-v-cartessa-aesthetics-llc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1119.OPINION.11-18-2026_2788213.pdf"
    },
