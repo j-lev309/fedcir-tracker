@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:43:59+00:00",
+ "generated_at": "2026-12-29T20:48:24+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 2,
+    "count": 8,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 0,
+    "count": 6,
     "resume_url": null
    },
    "audio": {
@@ -47,25 +47,159 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8136,
+   "expected": 8142,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
   "opinion_text_fetch_cap": 600,
-  "latest_decision_date": "2026-12-28",
+  "latest_decision_date": "2026-12-29",
   "next_argument_date": null
  },
  "stats": {
-  "total": 9005,
-  "pending": 835,
+  "total": 9010,
+  "pending": 834,
   "scheduled": 0,
   "awaiting": 31,
-  "decided": 8139,
-  "precedential": 1466,
+  "decided": 8145,
+  "precedential": 1467,
   "rule36": 3
  },
  "upcoming_argument_docket_numbers": [],
  "cases": [
+  {
+   "docket_number": "CL-11457344",
+   "case_name": "Rozier v. USPS",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-29",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11457344/rozier-v-usps/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-1154.ORDER.12-29-2026_2807522.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11457344/rozier-v-usps/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11456863",
+   "case_name": "Walker v. MSPB",
+   "case_type": "Federal Employment",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-29",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11456863/walker-v-mspb/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1994.ORDER.12-29-2026_2807175.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11456863/walker-v-mspb/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11457009",
+   "case_name": "Foshan Huayun Technology Co., Ltd. v. Schedule a",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-29",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11457009/foshan-huayun-technology-co-ltd-v-schedule-a/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/27-1007.ORDER.12-29-2026_2807283.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11457009/foshan-huayun-technology-co-ltd-v-schedule-a/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "2026-1581",
+   "case_name": "Arbutus Biopharma Corporation v. Moderna, Inc.",
+   "case_type": "Patent (District Ct.)",
+   "origin": "United States District Court for the District of Delaware",
+   "status": "Decided",
+   "date_filed": "2026-03-30",
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-29",
+    "precedential_status": "Published",
+    "disposition": "Opinion",
+    "url_cl": "https://www.courtlistener.com/opinion/11457010/arbutus-biopharma-corporation-v-moderna-inc/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1581.OPINION.12-29-2026_2807241.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/docket/73112791/arbutus-biopharma-corporation-v-moderna-inc/",
+   "url_audio": "https://www.courtlistener.com/audio/107472/arbutus-biopharma-corporation-v-moderna-inc/"
+  },
+  {
+   "docket_number": "CL-11456936",
+   "case_name": "Szanto v. San Diego County, Ca",
+   "case_type": "Other / Unclassified",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-29",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11456936/szanto-v-san-diego-county-ca/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-2203.ORDER.12-29-2026_2807213.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11456936/szanto-v-san-diego-county-ca/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11456937",
+   "case_name": "Salazar v. MSPB",
+   "case_type": "Federal Employment",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-29",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11456937/salazar-v-mspb/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1680.ORDER.12-29-2026_2807200.pdf"
+   },
+   "panel": [],
+   "patent_issues": [],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11456937/salazar-v-mspb/",
+   "url_audio": null
+  },
   {
    "docket_number": "CL-11456490",
    "case_name": "In Re CROWDSTRIKE, INC.",
@@ -2204,7 +2338,7 @@
    "decision": {
     "date": "2026-11-19",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11066563/touchmusic-entertainment-llc-v-netflix-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1960.OPINION.11-19-2026_2788711.pdf"
    },
@@ -2228,7 +2362,7 @@
    "decision": {
     "date": "2026-11-19",
     "precedential_status": "Unpublished",
-    "disposition": "Opinion",
+    "disposition": null,
     "url_cl": "https://www.courtlistener.com/opinion/11066564/touchmusic-entertainment-llc-v-apple-inc/",
     "url_pdf": "https://cafc.uscourts.gov/opinions-orders/25-1733.OPINION.11-19-2026_2788724.pdf"
    },
@@ -24712,22 +24846,6 @@
    "summary": "The Federal Circuit affirmed the Veterans Court's denial of Mackey's claim for special monthly compensation under 38 U.S.C. \u00a7 1114(s), holding that the statutory phrase \"a service-connected disability rated as total\" requires a single service-connected disability rated as totally disabling, not multiple disabilities with combined ratings totaling 100 percent or a TDIU rating based on multiple disabilities. The court's textual analysis emphasized the singular \"a disability\" language in \u00a7 1114(s) and applied the expressio unius canon to distinguish between the statute's use of singular and plural forms, rejecting Mackey's argument that multiple disabilities grouped as \"one disability\" under 38 C.F.R. \u00a7 4.16(a) for TDIU eligibility purposes could satisfy \u00a7 1114(s)'s requirement.",
    "url_cl": "https://www.courtlistener.com/docket/69157042/mackey-v-collins/",
    "url_audio": "https://www.courtlistener.com/audio/102523/mackey-v-collins/"
-  },
-  {
-   "docket_number": "2026-1581",
-   "case_name": "Arbutus Biopharma Corporation v. Moderna, Inc.",
-   "case_type": "Patent (District Ct.)",
-   "origin": "United States District Court for the District of Delaware",
-   "status": "Pending / Briefing",
-   "date_filed": "2026-03-30",
-   "date_argued": null,
-   "argument": null,
-   "decision": null,
-   "panel": [],
-   "patent_issues": [],
-   "summary": null,
-   "url_cl": "https://www.courtlistener.com/docket/73112791/arbutus-biopharma-corporation-v-moderna-inc/",
-   "url_audio": "https://www.courtlistener.com/audio/107472/arbutus-biopharma-corporation-v-moderna-inc/"
   },
   {
    "docket_number": "2026-1586",
