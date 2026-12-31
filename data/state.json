@@ -1,8 +1,8 @@
 {
  "dockets": {
-  "last_attempt": "2026-12-31T01:41:58+00:00",
+  "last_attempt": "2026-12-31T20:31:52+00:00",
   "caught_up": true,
-  "last_ok": "2026-12-31T01:41:58+00:00",
+  "last_ok": "2026-12-31T20:31:52+00:00",
   "backfill_done": true,
   "backfill_completed_at": "2026-07-21",
   "last_id": 75493053,
@@ -11,39 +11,39 @@
   "frontier_date": "2020-01-01"
  },
  "clusters": {
-  "last_attempt": "2026-12-31T01:41:58+00:00",
+  "last_attempt": "2026-12-31T20:31:52+00:00",
   "caught_up": true,
-  "last_ok": "2026-12-31T01:41:58+00:00",
+  "last_ok": "2026-12-31T20:31:52+00:00",
   "backfill_done": true,
-  "last_id": 11458427,
-  "last_date": "2026-12-30",
+  "last_id": 11459104,
+  "last_date": "2026-12-31",
   "backfill_completed_at": "2026-07-28",
   "resume_url": null,
   "frontier_date": "2020-01-01"
  },
  "opinions": {
-  "last_id": 12145011,
-  "last_attempt": "2026-12-31T01:41:58+00:00",
+  "last_id": 12145847,
+  "last_attempt": "2026-12-31T20:31:52+00:00",
   "caught_up": true,
   "backfill_done": true,
-  "last_ok": "2026-12-31T01:41:58+00:00",
+  "last_ok": "2026-12-31T20:31:52+00:00",
   "backfill_completed_at": "2026-07-31",
   "resume_url": null,
   "frontier_date": "2020-01-01",
-  "last_date": "2026-12-30"
+  "last_date": "2026-12-31"
  },
  "audio": {
   "last_id": 108273,
-  "last_attempt": "2026-12-31T01:41:58+00:00",
+  "last_attempt": "2026-12-31T20:31:52+00:00",
   "caught_up": true,
-  "last_ok": "2026-12-31T01:41:58+00:00",
+  "last_ok": "2026-12-31T20:31:52+00:00",
   "backfill_done": true,
   "backfill_completed_at": "2026-07-31",
   "resume_url": null,
   "frontier_date": "2020-01-01",
   "last_date": "2026-12-15"
  },
- "run_no": 692,
+ "run_no": 693,
  "schema_v17": true,
  "judge_names": {},
  "schema_v22": true,
