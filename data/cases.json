@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:35:19+00:00",
+ "generated_at": "2026-12-31T21:23:42+00:00",
  "window_since": "2020-01-01",
  "coverage": {
   "complete": true,
@@ -18,13 +18,13 @@
    "clusters": {
     "complete": true,
     "reason": "ok",
-    "count": 12,
+    "count": 13,
     "resume_url": null
    },
    "opinions": {
     "complete": true,
     "reason": "ok",
-    "count": 2,
+    "count": 1,
     "resume_url": null
    },
    "audio": {
@@ -47,7 +47,7 @@
   "summaries": {
    "enabled": true,
    "have": 1584,
-   "expected": 8146,
+   "expected": 8147,
    "complete": false
   },
   "opinion_text_fetches_this_run": 600,
@@ -56,11 +56,11 @@
   "next_argument_date": null
  },
  "stats": {
-  "total": 9013,
+  "total": 9014,
   "pending": 833,
   "scheduled": 0,
   "awaiting": 31,
-  "decided": 8149,
+  "decided": 8150,
   "precedential": 1467,
   "rule36": 3
  },
@@ -108,6 +108,30 @@
    "patent_issues": [],
    "summary": null,
    "url_cl": "https://www.courtlistener.com/opinion/11459104/cai-v-hhs/",
+   "url_audio": null
+  },
+  {
+   "docket_number": "CL-11459539",
+   "case_name": "Sportscastr Inc. v. Squires",
+   "case_type": "Patent (PTAB)",
+   "origin": null,
+   "status": "Decided",
+   "date_filed": null,
+   "date_argued": null,
+   "argument": null,
+   "decision": {
+    "date": "2026-12-31",
+    "precedential_status": "Unpublished",
+    "disposition": null,
+    "url_cl": "https://www.courtlistener.com/opinion/11459539/sportscastr-inc-v-squires/",
+    "url_pdf": "https://cafc.uscourts.gov/opinions-orders/26-1802.ORDER.12-31-2026_2808843.pdf"
+   },
+   "panel": [],
+   "patent_issues": [
+    "Other / Procedural"
+   ],
+   "summary": null,
+   "url_cl": "https://www.courtlistener.com/opinion/11459539/sportscastr-inc-v-squires/",
    "url_audio": null
   },
   {
